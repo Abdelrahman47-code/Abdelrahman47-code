@@ -347,8 +347,7 @@ Predictive machine learning models and interactive BI dashboards.
 
 - 🚀 **Modresy:** Supported by the Innovators Support Fund (ISF) through the "Your Project ... Your Startup" program.
 - 🌌 **NASA Space Apps Challenge:** Galactic Local Judge.
-- 👨‍💼 **PIE & AI Shebeen:** Former El-Kom Director, contributing to AI community activities and workshops.
-- 💡 **ITIDA Gigs Program:** Participant.
+- 👨‍💼 **PIE & AI Shebeen:** Former Director, contributing to AI community activities and workshops.
 - 🏅 **Competitions:** ECPC, ICMTC-AIC, Digitopia, Kaggle, and Fawry.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,6,12&height=2" width="100%" alt=""/>
