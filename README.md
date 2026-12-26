@@ -61,9 +61,9 @@ My work sits at the intersection of **Artificial Intelligence, Generative AI, an
   <img src="https://streak-stats.demolab.com/?user=Abdelrahman47-code&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Contribution Streak" width="90%"/>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%"/>
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=Abdelrahman47-code&theme=github-dark&mode=dark" alt="GitHub Profile Signal" width="100%"/>
